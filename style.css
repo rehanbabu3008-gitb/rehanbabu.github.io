@@ -1,0 +1,105 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+  background: #1a1a2e;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: #eaeaea;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00adb5;
+}
+
+/* Section Styling */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Headings */
+h1, h2 {
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+/* Home Section */
+#home {
+  text-align: center;
+  background: linear-gradient(to right, #00adb5, #393e46);
+  color: white;
+  padding: 100px 20px;
+}
+
+#home h1 {
+  font-size: 3em;
+}
+
+#home p {
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+/* About, Experience, Skills, Projects */
+section ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+section p, section li {
+  font-size: 1.1em;
+}
+
+/* Contact Section */
+#contact {
+  text-align: center;
+  background: #eeeeee;
+  padding: 50px 20px;
+}
+
+#contact p {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+/* Links */
+a {
+  color: #00adb5;
+}
+
+a:hover {
+  text-decoration: underline;
+}
